@@ -1,10 +1,16 @@
 # Hi, I'm Khang Tran
 
-I'm an M.S. Finance and MBA candidate at Portland State University. I earned my B.B.A. in Finance and Management Information Systems from the University of New Mexico (Magna Cum Laude). I want to build a career in investment banking.
+I am a graduate student at Portland State University pursuing a dual degree in Finance (M.S.) and Business Administration (MBA), with a B.B.A. in Finance from the University of New Mexico.
 
-At UNM, I was a performance attribution analyst for the UNM Regents' institutional portfolio. I also worked as a financial research aide and a faculty aide in the finance department.
+My experience combines financial analysis, investment research, academic support, and financial planning. During my undergraduate studies, I worked on a project involving the UNM Regents’ portfolio, where I developed the analytical case and presented an investment recommendation to the Investment Association Council.
 
-This GitHub holds my financial models, data work and code. Every project has a README with the method, the key results and the sources.
+As a Faculty Aide in UNM’s Department of Finance and Innovation, I supported two professors across four courses: Corporate Finance, Derivatives, Advanced Corporate Finance, and Financial Management. My responsibilities included grading, tutoring, holding office hours, and assisting with research. I have also supported financial planning activities at Northwestern Mutual.
+
+I work with SQL, R, Python, Tableau, and Excel, including researching companies and developing financial analyses using information from company filings. I am particularly interested in evaluating the financial impact of business decisions and translating financial data into actionable insights.
+
+I value fast-paced, collaborative environments and am motivated by organizations that combine strong business performance with lasting social impact, fairness, and well-being.
+
+I am always excited to connect with professionals, exchange ideas, and explore opportunities to contribute, learn, and grow.
 
 ## Projects
 
