@@ -15,8 +15,8 @@ This GitHub holds my financial models, data work and code. Every project has a R
 | [portfolio-analytics-r](https://github.com/trmkhang56/portfolio-analytics-r) | 30 R scripts: efficient frontier, factor models, VaR, Brinson attribution and stress tests, including the UNM Regents portfolio |
 | [derivatives-and-risk-models](https://github.com/trmkhang56/derivatives-and-risk-models) | Black-Scholes vs. binomial pricing, Greeks, collars, Merton credit risk, FX hedging, portfolio models |
 | [tableau-superstore-discount-case](https://github.com/trmkhang56/tableau-superstore-discount-case) | Tableau Story and what-if model: a 20% discount cap lifts profit by about 53% |
-| [finance-accounting-formulas-py-sql](https://github.com/trmkhang56/finance-accounting-formulas-py-sql) | 20 finance and accounting formulas as tested Python functions, with real use cases |
+| [finance-accounting-formulas-py-sql](https://github.com/trmkhang56/finance-accounting-formulas-py-sql) | 20 finance and accounting formulas as tested Python functions, plus SQL (SQLite) queries on transaction data |
 
 ## Tools
 
-Excel (financial modeling, Solver) · R (quantmod, PerformanceAnalytics, PortfolioAnalytics) · Python (pandas, matplotlib) · Tableau · Bloomberg Terminal · SEC EDGAR / XBRL
+Excel (financial modeling, Solver) · R (quantmod, PerformanceAnalytics, PortfolioAnalytics) · Python (pandas, matplotlib) · SQL (SQLite) · Tableau · Bloomberg Terminal · SEC EDGAR / XBRL
